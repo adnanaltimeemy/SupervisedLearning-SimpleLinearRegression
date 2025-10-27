@@ -100,7 +100,7 @@ Plots generated in the notebook include:
 ## 🧑‍💻 Author
 
 **Adnan Altimeemy**  
-Data Scientist and Eductor - 
+Data Scientist - 
 Educational Data Science & Machine Learning Enthusiast
 
 ---
